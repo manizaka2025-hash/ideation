@@ -114,7 +114,7 @@ Working name: *Two Sentences From Divorce (Story Version)*
 
 _Add anything set in the original chat that isn't captured above (length, word count, target platform, voice/TTS settings, banned words, etc.)._
 
-- 
+- **Language:** the user writes in Urdu, but always reply to them in English.
 
 ## 7. Open threads / next steps
 
